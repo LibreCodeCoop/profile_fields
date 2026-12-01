@@ -9,4 +9,4 @@
 {"workflow":"openapi.yml","sha256":"fbad4ed3a459b507b7a35425d1916fdeac8cab70d0c8ca2af4fd19226436501e","catalog_commit":"3af264ca6c15bf8799a38e7292916cc59c689f93"}
 {"workflow":"psalm.yml","sha256":"0dde38b2c1fdbc973e5cba0574d4249219d26b894db82d0dd71fbec53f6bdd1a","catalog_commit":"3af264ca6c15bf8799a38e7292916cc59c689f93"}
 {"workflow":"reuse.yml","sha256":"f563735e1a573cca3acb2975321ee760e5d52cb6ca64bfcc11a5da4ae0f9bf73","catalog_commit":"3af264ca6c15bf8799a38e7292916cc59c689f93"}
-{"workflow":"sync-workflow-templates.yml","sha256":"9d749b928e3c372955ae3caf9c6316abb7c57b327c0ac7a165a95b5ef0d5c74e","catalog_commit":"2ef7ac8b8056eeadf14aaa840b77f6f27c729ddd"}
+{"workflow":"sync-workflow-templates.yml","sha256":"f0490b0bbc98ace569c871a4d58bf787c84d03b7af12a20fdef2637cfe0d11bf","catalog_commit":"bb89cf9101eaffb25cc3af5bfb861aa3b83fafc0"}
