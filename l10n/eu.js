@@ -22,6 +22,7 @@ OC.L10N.register(
     "Select" : "Hautatu",
     "Multiselect" : "Multi-hautapena",
     "Admins only" : "Administratzaileak soilik",
+    "Actions for {label}" : "{label} kontuaren ekintzak",
     "Active" : "Aktibo",
     "Inactive" : "Ez-aktibo",
     "Label" : "Etiketa",
