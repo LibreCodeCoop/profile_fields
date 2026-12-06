@@ -3,10 +3,10 @@
 
 # workflow-lock-schema: 3
 
-{"workflow":"lint-info-xml.yml","sha256":"3a2ed92f25ae9a233d6d64d44bd122b39dee0f153e7a1a9dc81bfb19adcec09b","catalog_commit":"3af264ca6c15bf8799a38e7292916cc59c689f93"}
-{"workflow":"lint-php-cs.yml","sha256":"5a9693b730f2f5196002e0d70af635bb5122ee2460096871818c508dc7553742","catalog_commit":"3af264ca6c15bf8799a38e7292916cc59c689f93"}
-{"workflow":"lint-php.yml","sha256":"83d968027814e65e315744d535022cd81d5c96ed38c449d96d74dda8828f4728","catalog_commit":"3af264ca6c15bf8799a38e7292916cc59c689f93"}
-{"workflow":"openapi.yml","sha256":"fbad4ed3a459b507b7a35425d1916fdeac8cab70d0c8ca2af4fd19226436501e","catalog_commit":"3af264ca6c15bf8799a38e7292916cc59c689f93"}
-{"workflow":"psalm.yml","sha256":"0dde38b2c1fdbc973e5cba0574d4249219d26b894db82d0dd71fbec53f6bdd1a","catalog_commit":"3af264ca6c15bf8799a38e7292916cc59c689f93"}
-{"workflow":"reuse.yml","sha256":"f563735e1a573cca3acb2975321ee760e5d52cb6ca64bfcc11a5da4ae0f9bf73","catalog_commit":"3af264ca6c15bf8799a38e7292916cc59c689f93"}
-{"workflow":"sync-workflow-templates.yml","sha256":"f0490b0bbc98ace569c871a4d58bf787c84d03b7af12a20fdef2637cfe0d11bf","catalog_commit":"bb89cf9101eaffb25cc3af5bfb861aa3b83fafc0"}
+{"workflow":"lint-info-xml.yml","sha256":"3a2ed92f25ae9a233d6d64d44bd122b39dee0f153e7a1a9dc81bfb19adcec09b","catalog_commit":"6fdd6f655752fc12d52a8ca73853de28208c3027"}
+{"workflow":"lint-php-cs.yml","sha256":"5a9693b730f2f5196002e0d70af635bb5122ee2460096871818c508dc7553742","catalog_commit":"6fdd6f655752fc12d52a8ca73853de28208c3027"}
+{"workflow":"lint-php.yml","sha256":"83d968027814e65e315744d535022cd81d5c96ed38c449d96d74dda8828f4728","catalog_commit":"6fdd6f655752fc12d52a8ca73853de28208c3027"}
+{"workflow":"openapi.yml","sha256":"fbad4ed3a459b507b7a35425d1916fdeac8cab70d0c8ca2af4fd19226436501e","catalog_commit":"6fdd6f655752fc12d52a8ca73853de28208c3027"}
+{"workflow":"psalm.yml","sha256":"0dde38b2c1fdbc973e5cba0574d4249219d26b894db82d0dd71fbec53f6bdd1a","catalog_commit":"6fdd6f655752fc12d52a8ca73853de28208c3027"}
+{"workflow":"reuse.yml","sha256":"f563735e1a573cca3acb2975321ee760e5d52cb6ca64bfcc11a5da4ae0f9bf73","catalog_commit":"6fdd6f655752fc12d52a8ca73853de28208c3027"}
+{"workflow":"sync-workflow-templates.yml","sha256":"28b9b7ac78b0a240e2a7b7bbde7a96816c9de4aa7099abebff0668a05a3b69cc","catalog_commit":"6fdd6f655752fc12d52a8ca73853de28208c3027"}
