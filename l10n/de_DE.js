@@ -84,7 +84,7 @@ OC.L10N.register(
     "Choose one of the predefined options." : "Eine der vordefinierten Optionen auswählen.",
     "Choose one or more predefined options." : "Eine oder mehrere vordefinierte Optionen auswählen.",
     "Enter a value" : "Einen Wert eingeben",
-    "Enter a number" : "Nummer eingeben",
+    "Enter a number" : "Zahl eingeben",
     "Select true or false" : "Wahr oder falsch auswählen",
     "Select a date" : "Datum auswählen",
     "Enter a URL" : "Eine URL eingeben",
