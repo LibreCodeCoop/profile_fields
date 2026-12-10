@@ -1,7 +1,9 @@
 OC.L10N.register(
     "profile_fields",
     {
+    "Enter a number" : "Wpisz liczbę",
     "Select a date" : "Wybierz datę",
+    "Enter an email address" : "Wpisz adres e-mail",
     "True" : "Prawda",
     "False" : "Nieprawda",
     "{fieldLabel}: {message}" : "{fieldLabel}: {message}",

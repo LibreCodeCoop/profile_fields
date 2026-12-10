@@ -1,7 +1,9 @@
 OC.L10N.register(
     "profile_fields",
     {
+    "Enter a number" : "Въведете число",
     "Select a date" : "Избор на дата",
+    "Enter an email address" : "Въведете имейл адрес",
     "True" : "Вярно",
     "False" : "Невярно",
     "Cancel" : "Cancel",
@@ -10,6 +12,7 @@ OC.L10N.register(
     "Options" : "Опции",
     "Move up" : "Преместване нагоре",
     "Move down" : "Преместване  надолу",
+    "Add multiple options" : "Добавяне на няколко опции",
     "Text" : "Текст",
     "Number" : "Номер",
     "Date" : "Дата",
