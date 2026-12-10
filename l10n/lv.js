@@ -1,11 +1,14 @@
 OC.L10N.register(
     "profile_fields",
     {
+    "Enter a number" : "Ievadīt skaitli",
+    "Enter an email address" : "Ievadīt e-pasta adresi",
     "Cancel" : "Atcelt",
     "Save changes" : "Saglabāt izmaiņas",
     "Options" : "Iespējas",
     "Move up" : "Pārvietot augšup",
     "Move down" : "Pārvietot lejup",
+    "Add multiple options" : "Pievienot vairākas iespējas",
     "Text" : "Teksts",
     "Number" : "Skaitlis",
     "Date" : "Datums",
