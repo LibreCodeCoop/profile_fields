@@ -1,7 +1,9 @@
 OC.L10N.register(
     "profile_fields",
     {
+    "Enter a number" : "Vpišite število",
     "Select a date" : "Izbor datuma",
+    "Enter an email address" : "Vpišite elektronski naslov",
     "True" : "Prav",
     "False" : "Napak",
     "Cancel" : "Prekliči",

@@ -24,6 +24,7 @@ OC.L10N.register(
     "Options" : "Valinnat",
     "Move up" : "Siirrä ylös",
     "Move down" : "Siirrä alas",
+    "Add multiple options" : "Lisää useita valintoja",
     "Text" : "Teksti",
     "Number" : "Numero",
     "Boolean" : "Totuusarvo",

@@ -1,11 +1,14 @@
 OC.L10N.register(
     "profile_fields",
     {
+    "Enter a number" : "Skriv inn eit tal",
+    "Enter an email address" : "Skriv inn ei e-postadresse",
     "Cancel" : "Cancel",
     "Save changes" : "Lagre endringar",
     "Options" : "Alternativ",
     "Move up" : "Flytt opp",
     "Move down" : "Flytt ned",
+    "Add multiple options" : "Legg til fleire alternativ",
     "Text" : "Tekst",
     "Number" : "Tal",
     "Date" : "Dato",

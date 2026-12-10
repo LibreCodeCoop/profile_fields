@@ -1,5 +1,7 @@
 { "translations": {
+    "Enter a number" : "Въведете число",
     "Select a date" : "Избор на дата",
+    "Enter an email address" : "Въведете имейл адрес",
     "True" : "Вярно",
     "False" : "Невярно",
     "Cancel" : "Cancel",
@@ -8,6 +10,7 @@
     "Options" : "Опции",
     "Move up" : "Преместване нагоре",
     "Move down" : "Преместване  надолу",
+    "Add multiple options" : "Добавяне на няколко опции",
     "Text" : "Текст",
     "Number" : "Номер",
     "Date" : "Дата",
