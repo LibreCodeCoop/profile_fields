@@ -5,6 +5,7 @@ OC.L10N.register(
     "Enter an email address" : "Skriv inn ei e-postadresse",
     "Cancel" : "Cancel",
     "Save changes" : "Lagre endringar",
+    "Option {position}" : "Alternativ {position}",
     "Options" : "Alternativ",
     "Move up" : "Flytt opp",
     "Move down" : "Flytt ned",

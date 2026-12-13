@@ -21,6 +21,7 @@ OC.L10N.register(
     "Cancel" : "Peruuta",
     "Saving changes …" : "Tallennetaan muutoksia …",
     "Save changes" : "Tallenna muutokset",
+    "Option {position}" : "Vaihtoehto {position}",
     "Options" : "Valinnat",
     "Move up" : "Siirrä ylös",
     "Move down" : "Siirrä alas",
