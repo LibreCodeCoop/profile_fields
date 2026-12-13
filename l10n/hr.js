@@ -8,6 +8,7 @@ OC.L10N.register(
     "False" : "Netočno",
     "Cancel" : "Otkaži",
     "Save changes" : "Spremi promjene",
+    "Option {position}" : "Opcija {position}",
     "Options" : "Mogućnosti",
     "Move up" : "Premjesti gore",
     "Move down" : "Premjesti dolje",
