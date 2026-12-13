@@ -22,6 +22,7 @@ OC.L10N.register(
     "Admins only" : "仅管理员",
     "Actions for {label}" : "{label} 的操作",
     "Active" : "作用",
+    "Drag to reorder" : "拖动以重新排序",
     "Label" : "标签",
     "Rules" : "规则",
     "Visibility" : "可见性",

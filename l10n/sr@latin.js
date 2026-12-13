@@ -4,6 +4,7 @@ OC.L10N.register(
     "Enter a number" : "Unesite broj",
     "Enter an email address" : "Unesite i-mejl adresu",
     "Cancel" : "Poništi",
+    "Option {position}" : "Opcija {position}",
     "Options" : "Izbori",
     "Move up" : "Pomeri nagore",
     "Move down" : "Pomeri nadole",
