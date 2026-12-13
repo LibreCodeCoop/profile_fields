@@ -5,6 +5,7 @@ OC.L10N.register(
     "Enter an email address" : "Ievadīt e-pasta adresi",
     "Cancel" : "Atcelt",
     "Save changes" : "Saglabāt izmaiņas",
+    "Option {position}" : "{position}. iespēja",
     "Options" : "Iespējas",
     "Move up" : "Pārvietot augšup",
     "Move down" : "Pārvietot lejup",

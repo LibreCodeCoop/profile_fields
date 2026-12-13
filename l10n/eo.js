@@ -5,6 +5,7 @@ OC.L10N.register(
     "Enter an email address" : "Entajpu retpoŝtadreson",
     "Cancel" : "Cancel",
     "Save changes" : "Konservi ŝanĝojn",
+    "Option {position}" : "Opcio {position}",
     "Options" : "Opcioj",
     "Move down" : "Movi malsupren",
     "Add multiple options" : "Aldoni plurajn opciojn",
