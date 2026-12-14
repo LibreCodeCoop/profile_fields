@@ -38,6 +38,7 @@ OC.L10N.register(
     "Enter a number" : "Voer een getal in",
     "Select a date" : "Selecteer een datum",
     "Enter an email address" : "Voer een e-mailadres in",
+    "Select an option" : "Een optie selecteren",
     "True" : "Waar",
     "False" : "Onjuist",
     "Cancel" : "Annuleer",

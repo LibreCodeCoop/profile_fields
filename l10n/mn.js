@@ -6,6 +6,7 @@ OC.L10N.register(
     "Enter an email address" : "Имэйл хаяг оруулна уу",
     "Cancel" : "‚Äì¬±‚Äì√¶‚Äì¬™‚Äì‚àè‚Äî√â‚Äì¬™‚Äì‚àû‚Äî√ñ",
     "Save changes" : "”®”©—Ä—á–ª”©–ª—Ç–∏–π–≥ —Ö–∞–¥–≥–∞–ª–∞—Ö",
+    "Option {position}" : "Сонголт {position}",
     "Options" : "Сонголтууд",
     "Move up" : "Дээшлүүлэх",
     "Move down" : "Доошлуулах",
