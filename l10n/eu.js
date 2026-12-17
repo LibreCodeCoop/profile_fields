@@ -26,6 +26,8 @@ OC.L10N.register(
     "Actions for {label}" : "{label} kontuaren ekintzak",
     "Active" : "Aktibo",
     "Inactive" : "Ez-aktibo",
+    "Delete field" : "Ezabatu eremua",
+    "Drag to reorder" : "Arrastatu berrantolatzeko",
     "Field key" : "Eremuaren gakoa",
     "Label" : "Etiketa",
     "Rules" : "Arauak",
