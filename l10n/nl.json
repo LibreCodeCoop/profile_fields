@@ -10,7 +10,7 @@
     "Field visibility cannot be changed by the user" : "Zichtbaarheid van het veld kan niet door de gebruiker aangepast worden",
     "Profile fields" : "Profielvelden",
     "Profile field updated" : "Profielveld bijgewerkt",
-    "%1$s changed profile field \"%3$s\" for user %2$s." : "%1$s wijzigde profielveld \"%3$s\" voor gebruiker %2$s.",
+    "%1$s changed profile field \"%3$s\" for user %2$s." : "%1$s heeft profielveld \"%3$s\" voor gebruiker %2$s gewijzigd.",
     "Profile directory" : "Profielgids",
     "\"field_key\" already exists" : "\"field_key\" bestaat al",
     "Options could not be encoded: %s" : "Opties kunnen niet worden gecodeerd: %s",
