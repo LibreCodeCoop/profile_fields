@@ -7,6 +7,7 @@ OC.L10N.register(
     "Save changes" : "Konservi ŝanĝojn",
     "Option {position}" : "Opcio {position}",
     "Options" : "Opcioj",
+    "Move up" : "Movi supren",
     "Move down" : "Movi malsupren",
     "Add multiple options" : "Aldoni plurajn opciojn",
     "Text" : "Teksto",
