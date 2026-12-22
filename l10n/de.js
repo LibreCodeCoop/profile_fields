@@ -185,7 +185,7 @@ OC.L10N.register(
     "Identity" : "Identität",
     "Field key" : "Feldschlüssel",
     "Stable identifier used in APIs and integrations." : "Stabiler Bezeichner, der in APIs und Integrationen verwendet wird.",
-    "Label" : "Kennzeichnung",
+    "Label" : "Beschriftung",
     "Visible name shown in settings and profile forms." : "Der Name wird in den Einstellungen und Profilformularen angezeigt.",
     "Rules" : "Regeln",
     "Edit policy" : "Richtlinie bearbeiten",
