@@ -1,6 +1,8 @@
 OC.L10N.register(
     "profile_fields",
     {
+    "Enter a number" : "Ingresa un número",
+    "Enter an email address" : "Ingresa una dirección de correo electrónico",
     "True" : "Verdadero",
     "False" : "Falso",
     "Cancel" : "Cancelar",
@@ -8,8 +10,10 @@ OC.L10N.register(
     "Options" : "Opciones",
     "Move up" : "Mover arriba",
     "Move down" : "Mover abajo",
+    "Add multiple options" : "Agregar varias opciones",
     "Text" : "Texto",
     "Number" : "Número",
+    "URL" : "URL",
     "Multiselect" : "Multiselección",
     "Admins only" : "Solo administradores",
     "Active" : "Activo",

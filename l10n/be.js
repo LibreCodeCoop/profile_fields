@@ -1,13 +1,16 @@
 OC.L10N.register(
     "profile_fields",
     {
+    "Enter a number" : "Увядзіце лік",
     "Select a date" : "Выберыце дату",
+    "Enter an email address" : "Увядзіце адрас электроннай пошты",
     "Cancel" : "Скасаваць",
     "Save changes" : "Захаваць змены",
     "Option {position}" : "Варыянт {position}",
     "Options" : "Параметры",
     "Move up" : "Перамясціць уверх",
     "Move down" : "Перамясціць уніз",
+    "Add multiple options" : "Дадаць некалькі варыянтаў",
     "Text" : "Тэкст",
     "Number" : "Нумар",
     "Date" : "Дата",

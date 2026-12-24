@@ -1,12 +1,16 @@
 OC.L10N.register(
     "profile_fields",
     {
+    "Enter a number" : "Внесете број",
     "Select a date" : "Избери датум",
+    "Enter an email address" : "Внесете адреса за е-пошта",
     "Cancel" : "Откажи",
     "Save changes" : "Зачувај ги промените",
+    "Option {position}" : "Опција {position}",
     "Options" : "Опции",
     "Move up" : "Помести горе",
     "Move down" : "Помести доле",
+    "Add multiple options" : "Додади повеќе опции",
     "Text" : "Текст",
     "Number" : "Број",
     "Date" : "Датум",
