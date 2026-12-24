@@ -1,12 +1,16 @@
 OC.L10N.register(
     "profile_fields",
     {
+    "Enter a number" : "Sláðu inn tölu",
     "Select a date" : "Veldu dagsetningu",
+    "Enter an email address" : "Sláðu inn tölvupóstfang",
     "Cancel" : "Cancel",
     "Save changes" : "Vista breytingar",
+    "Option {position}" : "Valkostur {position}",
     "Options" : "Valkostir",
     "Move up" : "Færa upp",
     "Move down" : "Færa niður",
+    "Add multiple options" : "Bæta við mörgum valkostum",
     "Text" : "Texti",
     "Number" : "Tala",
     "Date" : "Dagsetning",

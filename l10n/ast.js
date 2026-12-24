@@ -1,11 +1,15 @@
 OC.L10N.register(
     "profile_fields",
     {
+    "Enter a number" : "Introduz un númberu",
+    "Enter an email address" : "Introduz una direición de corréu electrónicu",
     "Cancel" : "Cancel",
     "Save changes" : "Guardar los cambeos",
+    "Option {position}" : "Opción {position}",
     "Options" : "Opciones",
     "Move up" : "Xubir",
     "Move down" : "Baxar",
+    "Add multiple options" : "Amestar múltiples opciones",
     "Text" : "Testu",
     "Number" : "Númberu",
     "Date" : "Data",
