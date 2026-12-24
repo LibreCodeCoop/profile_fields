@@ -1,10 +1,14 @@
 OC.L10N.register(
     "profile_fields",
     {
+    "Enter a number" : "Vendosni një numër",
+    "Enter an email address" : "Vendosni një adresë email",
     "Cancel" : "Cancel",
+    "Option {position}" : "Opsioni {position}",
     "Options" : "Opsione",
     "Move up" : "Lëviz lart",
     "Move down" : "Lëviz poshtë",
+    "Add multiple options" : "Shto disa opsione",
     "Text" : "Tekst",
     "Number" : "Numër",
     "URL" : "URL",
