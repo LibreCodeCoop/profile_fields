@@ -1,11 +1,15 @@
 OC.L10N.register(
     "profile_fields",
     {
+    "Enter a number" : "Ingrese un número",
     "Select a date" : "Elija una fecha",
+    "Enter an email address" : "Ingrese una dirección de correo electrónico",
     "Cancel" : "Cancel",
+    "Option {position}" : "Opción {position}",
     "Options" : "Opciones",
     "Move up" : "Mover hacia arriba",
     "Move down" : "Mover hacia abajo",
+    "Add multiple options" : "Agregar opciones múltiples",
     "Text" : "Texto",
     "Number" : "Número",
     "Date" : "Fecha",
