@@ -22,6 +22,7 @@ OC.L10N.register(
     "Select" : "Seleccioneu",
     "Multiselect" : "Selecció múltiple",
     "Admins only" : "Només administradors",
+    "Actions for {label}" : "Accions per a {label}",
     "Active" : "Actiu",
     "Inactive" : "Inactiu",
     "Delete field" : "Suprimeix el camp",
