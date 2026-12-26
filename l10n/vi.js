@@ -1,11 +1,15 @@
 OC.L10N.register(
     "profile_fields",
     {
+    "Enter a number" : "Nhập một số",
+    "Enter an email address" : "Nhập địa chỉ email",
     "Cancel" : "Cancel",
     "Save changes" : "Lưu thay đổi",
+    "Option {position}" : "Tùy chọn {position}",
     "Options" : "Tùy chọn",
     "Move up" : "Di chuyển lên",
     "Move down" : "Di chuyển xuống",
+    "Add multiple options" : "Thêm nhiều tùy chọn",
     "Text" : "Văn bản",
     "Number" : "Số",
     "Date" : "Ngày",
