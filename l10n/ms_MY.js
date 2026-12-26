@@ -1,0 +1,25 @@
+OC.L10N.register(
+    "profile_fields",
+    {
+    "Enter a number" : "Masukkan nombor",
+    "Enter an email address" : "Masukkan alamat e-mel",
+    "Cancel" : "Cancel",
+    "Save changes" : "Simpan perubahan",
+    "Option {position}" : "Pilihan {position}",
+    "Options" : "Pilihan",
+    "Move up" : "Alih ke atas",
+    "Move down" : "Alih ke bawah",
+    "Add multiple options" : "Tambah berbilang pilihan",
+    "Text" : "Teks",
+    "Number" : "Nombor",
+    "Date" : "Tarikh",
+    "URL" : "URL",
+    "Email" : "Email",
+    "Label" : "Label",
+    "Visibility" : "Keterlihatan",
+    "Type" : "Jenis",
+    "Show to everyone" : "Tunjukkan kepada semua orang",
+    "Show to logged in accounts only" : "Tunjukkan kepada akaun yang log masuk sahaja",
+    "Hide" : "Sembunyikan"
+},
+"nplurals=1; plural=0;");

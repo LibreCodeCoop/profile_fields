@@ -1,7 +1,9 @@
 OC.L10N.register(
     "profile_fields",
     {
+    "Enter a number" : "숫자를 입력하세요",
     "Select a date" : "날짜 선택",
+    "Enter an email address" : "이메일 주소를 입력하세요",
     "Cancel" : "취소",
     "Save changes" : "설정 저장",
     "Option {position}" : "옵션 {position}",
@@ -9,6 +11,7 @@ OC.L10N.register(
     "Move up" : "위로 이동",
     "Move down" : "아래로 이동",
     "Option value" : "옵션값",
+    "Add multiple options" : "여러 선택지 추가",
     "Text" : "텍스트",
     "Number" : "숫자",
     "Date" : "날짜",
