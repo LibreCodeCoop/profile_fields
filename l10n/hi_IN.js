@@ -1,0 +1,25 @@
+OC.L10N.register(
+    "profile_fields",
+    {
+    "Enter a number" : "संख्या दर्ज करें",
+    "Enter an email address" : "ईमेल पता दर्ज करें",
+    "Cancel" : "Cancel",
+    "Save changes" : "बदलाव सहेजें",
+    "Option {position}" : "विकल्प {position}",
+    "Options" : "विकल्प",
+    "Move up" : "ऊपर ले जाएँ",
+    "Move down" : "नीचे ले जाएँ",
+    "Add multiple options" : "कई विकल्प जोड़ें",
+    "Text" : "टेक्स्ट",
+    "Number" : "संख्या",
+    "Date" : "तिथि",
+    "URL" : "URL",
+    "Email" : "ईमेल",
+    "Label" : "लेबल",
+    "Visibility" : "दृश्यता",
+    "Type" : "प्रकार",
+    "Show to everyone" : "सभी को दिखाएँ",
+    "Show to logged in accounts only" : "केवल लॉग इन किए हुए खातों को दिखाएँ",
+    "Hide" : "छिपाएँ"
+},
+"nplurals=2; plural=(n != 1);");
