@@ -2,13 +2,16 @@ OC.L10N.register(
     "profile_fields",
     {
     "Enter a number" : "ป้อนตัวเลข",
+    "Select a date" : "เลือกวันที่",
     "Enter an email address" : "ป้อนที่อยู่อีเมล",
+    "Select an option" : "เลือกตัวเลือก",
     "Cancel" : "Cancel",
     "Save changes" : "บันทึกการเปลี่ยนแปลง",
     "Option {position}" : "ตัวเลือก {position}",
     "Options" : "ตัวเลือก",
     "Move up" : "ย้ายขึ้น",
     "Move down" : "ย้ายลง",
+    "Option value" : "ค่าของตัวเลือก",
     "Add multiple options" : "เพิ่มตัวเลือกหลายรายการ",
     "Text" : "ข้อความ",
     "Number" : "ตัวเลข",
@@ -16,7 +19,14 @@ OC.L10N.register(
     "URL" : "URL",
     "Email" : "อีเมล",
     "Select" : "เลือก",
+    "Admins only" : "ผู้ดูแลระบบเท่านั้น",
+    "Active" : "กำลังดำเนินการ",
+    "Field key" : "คีย์ของฟิลด์",
+    "Label" : "ป้ายกำกับ",
+    "Rules" : "กฎเกณฑ์",
+    "Visibility" : "การมองเห็น",
     "Type" : "ประเภท",
-    "Hide" : "ซ๋อน"
+    "Hide" : "ซ๋อน",
+    "contains" : "มีคำว่า"
 },
 "nplurals=1; plural=0;");
