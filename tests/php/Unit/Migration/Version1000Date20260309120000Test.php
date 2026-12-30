@@ -36,6 +36,7 @@ class Version1000Date20260309120000Test extends TestCase {
 
 	private Schema $schema;
 
+	#[\Override]
 	protected function setUp(): void {
 		parent::setUp();
 		$this->schema = new Schema();

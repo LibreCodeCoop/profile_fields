@@ -32,6 +32,7 @@ class CreateTalkConversationProfileFieldChangeOperationTest extends TestCase {
 	private IUserManager&MockObject $userManager;
 	private CreateTalkConversationProfileFieldChangeOperation $operation;
 
+	#[\Override]
 	protected function setUp(): void {
 		parent::setUp();
 

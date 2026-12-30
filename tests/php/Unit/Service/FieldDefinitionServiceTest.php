@@ -28,6 +28,7 @@ class FieldDefinitionServiceTest extends TestCase {
 	private IL10N&MockObject $l10n;
 	private FieldDefinitionService $service;
 
+	#[\Override]
 	protected function setUp(): void {
 		parent::setUp();
 		$this->fieldDefinitionMapper = $this->createMock(FieldDefinitionMapper::class);

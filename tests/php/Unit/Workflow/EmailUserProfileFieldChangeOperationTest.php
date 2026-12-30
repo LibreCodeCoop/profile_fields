@@ -31,6 +31,7 @@ class EmailUserProfileFieldChangeOperationTest extends TestCase {
 	private IUserManager&MockObject $userManager;
 	private EmailUserProfileFieldChangeOperation $operation;
 
+	#[\Override]
 	protected function setUp(): void {
 		parent::setUp();
 

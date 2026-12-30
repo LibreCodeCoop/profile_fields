@@ -20,6 +20,7 @@ class AdminSectionTest extends TestCase {
 	private IURLGenerator&MockObject $urlGenerator;
 	private IL10N&MockObject $l10n;
 
+	#[\Override]
 	protected function setUp(): void {
 		parent::setUp();
 		$this->urlGenerator = $this->createMock(IURLGenerator::class);

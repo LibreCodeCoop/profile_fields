@@ -20,6 +20,7 @@ class OrphanedFieldValueCleanupServiceTest extends TestCase {
 	private IUserManager&MockObject $userManager;
 	private OrphanedFieldValueCleanupService $service;
 
+	#[\Override]
 	protected function setUp(): void {
 		parent::setUp();
 		$this->fieldValueMapper = $this->createMock(FieldValueMapper::class);
