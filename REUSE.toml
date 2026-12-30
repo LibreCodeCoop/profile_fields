@@ -28,6 +28,7 @@ path = [
   "package.json",
   "playwright/fixtures/*.png",
   "psalm.xml",
+  "renovate.json",
   "src/types/openapi/*.ts",
   "tests/integration/composer.json",
   "tests/integration/composer.lock",
