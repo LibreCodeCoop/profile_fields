@@ -24,6 +24,10 @@ updates:
     directory: /
     patterns: ["*"]
     multi-ecosystem-group: all-dependencies
+    ignore:
+      # TypeScript 7 has no compiler API, which the Vue compiler needs to build the app.
+      - dependency-name: typescript
+        versions: [">=7"]
 
   - package-ecosystem: github-actions
     directory: /

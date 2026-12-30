@@ -19,6 +19,7 @@ use PHPUnit\Framework\TestCase;
 class FieldDefinitionValidatorTest extends TestCase {
 	private FieldDefinitionValidator $validator;
 
+	#[\Override]
 	protected function setUp(): void {
 		parent::setUp();
 		$this->validator = new FieldDefinitionValidator();

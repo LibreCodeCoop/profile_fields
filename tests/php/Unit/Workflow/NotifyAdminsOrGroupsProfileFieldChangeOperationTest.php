@@ -35,6 +35,7 @@ class NotifyAdminsOrGroupsProfileFieldChangeOperationTest extends TestCase {
 	private IL10N&MockObject $l10n;
 	private NotifyAdminsOrGroupsProfileFieldChangeOperation $operation;
 
+	#[\Override]
 	protected function setUp(): void {
 		parent::setUp();
 

@@ -28,6 +28,7 @@ class ProfileFieldDirectorySearchServiceTest extends TestCase {
 	private IGroupManager&MockObject $groupManager;
 	private ProfileFieldDirectorySearchService $service;
 
+	#[\Override]
 	protected function setUp(): void {
 		parent::setUp();
 

@@ -34,6 +34,7 @@ class FieldValueAdminApiControllerTest extends TestCase {
 	private IL10N&MockObject $l10n;
 	private FieldValueAdminApiController $controller;
 
+	#[\Override]
 	protected function setUp(): void {
 		parent::setUp();
 		$this->request = $this->createMock(IRequest::class);

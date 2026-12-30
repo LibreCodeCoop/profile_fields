@@ -26,6 +26,7 @@ class DataImportServiceTest extends TestCase {
 	private IDBConnection&MockObject $connection;
 	private DataImportService $service;
 
+	#[\Override]
 	protected function setUp(): void {
 		parent::setUp();
 		$this->importPayloadValidator = $this->createMock(ImportPayloadValidator::class);
