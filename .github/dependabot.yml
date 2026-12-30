@@ -2,28 +2,30 @@
 # SPDX-License-Identifier: AGPL-3.0-or-later
 
 version: 2
+
+multi-ecosystem-groups:
+  all-dependencies:
+    schedule:
+      interval: weekly
+
 updates:
-  - package-ecosystem: "composer"
+  - package-ecosystem: composer
     directories:
-      - "/"
-      - "/vendor-bin/coding-standard"
-      - "/vendor-bin/openapi-extractor"
-      - "/vendor-bin/phpunit"
-      - "/vendor-bin/psalm"
-      - "/tests/integration"
-    schedule:
-      interval: "daily"
+      - /
+      - /vendor-bin/coding-standard
+      - /vendor-bin/openapi-extractor
+      - /vendor-bin/phpunit
+      - /vendor-bin/psalm
+      - /tests/integration
+    patterns: ["*"]
+    multi-ecosystem-group: all-dependencies
 
-  - package-ecosystem: "npm"
-    directory: "/"
-    schedule:
-      interval: "daily"
+  - package-ecosystem: npm
+    directory: /
+    patterns: ["*"]
+    multi-ecosystem-group: all-dependencies
 
-  - package-ecosystem: "github-actions"
-    directory: "/"
-    schedule:
-      interval: daily
-    groups:
-      release-tool-actions:
-        patterns:
-          - "LibreCodeCoop/release-tool/actions/*"
+  - package-ecosystem: github-actions
+    directory: /
+    patterns: ["*"]
+    multi-ecosystem-group: all-dependencies
