@@ -29,3 +29,13 @@ updates:
     directory: /
     patterns: ["*"]
     multi-ecosystem-group: all-dependencies
+    # BEGIN workflow catalog managed exclude-paths
+    exclude-paths:
+      - .github/workflows/lint-info-xml.yml
+      - .github/workflows/lint-php-cs.yml
+      - .github/workflows/lint-php.yml
+      - .github/workflows/openapi.yml
+      - .github/workflows/psalm.yml
+      - .github/workflows/reuse.yml
+      - .github/workflows/sync-workflow-templates.yml
+    # END workflow catalog managed exclude-paths
