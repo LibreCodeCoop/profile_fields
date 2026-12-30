@@ -29,6 +29,7 @@ class SendWebhookProfileFieldChangeOperationTest extends TestCase {
 	private IClient&MockObject $client;
 	private SendWebhookProfileFieldChangeOperation $operation;
 
+	#[\Override]
 	protected function setUp(): void {
 		parent::setUp();
 

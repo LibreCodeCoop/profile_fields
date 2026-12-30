@@ -20,6 +20,7 @@ use PHPUnit\Framework\TestCase;
 class FieldAccessServiceTest extends TestCase {
 	private FieldAccessService $service;
 
+	#[\Override]
 	protected function setUp(): void {
 		parent::setUp();
 		$this->service = new FieldAccessService();

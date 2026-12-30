@@ -26,6 +26,7 @@ class ImportPayloadValidatorTest extends TestCase {
 	private IUserManager&MockObject $userManager;
 	private ImportPayloadValidator $validator;
 
+	#[\Override]
 	protected function setUp(): void {
 		parent::setUp();
 		$this->fieldDefinitionService = $this->createMock(FieldDefinitionService::class);

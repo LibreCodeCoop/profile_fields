@@ -27,6 +27,7 @@ class LogProfileFieldChangeOperationTest extends TestCase {
 	private LoggerInterface&MockObject $logger;
 	private LogProfileFieldChangeOperation $operation;
 
+	#[\Override]
 	protected function setUp(): void {
 		parent::setUp();
 

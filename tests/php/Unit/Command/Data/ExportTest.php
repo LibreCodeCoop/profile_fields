@@ -23,6 +23,7 @@ class ExportTest extends TestCase {
 	private FieldValueMapper&MockObject $fieldValueMapper;
 	private Export $command;
 
+	#[\Override]
 	protected function setUp(): void {
 		parent::setUp();
 
@@ -67,7 +68,7 @@ class ExportTest extends TestCase {
 
 		self::assertSame(0, $exitCode);
 
-		/** @var array{exported_at: string, definitions: list<array<string, mixed>>, values: list<array<string, mixed>>} $payload */
+		/** @var array{schema_version: int, exported_at: string, definitions: list<array<string, mixed>>, values: list<array<string, mixed>>} $payload */
 		$payload = json_decode($tester->getDisplay(), true, 512, JSON_THROW_ON_ERROR);
 
 		self::assertSame(1, $payload['schema_version']);

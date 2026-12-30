@@ -19,6 +19,7 @@ class ImportTest extends TestCase {
 	private DataImportService&MockObject $dataImportService;
 	private Import $command;
 
+	#[\Override]
 	protected function setUp(): void {
 		parent::setUp();
 		$this->dataImportService = $this->createMock(DataImportService::class);

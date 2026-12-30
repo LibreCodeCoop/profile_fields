@@ -29,6 +29,7 @@ class FieldValueServiceTest extends TestCase {
 	private IL10N&MockObject $l10n;
 	private FieldValueService $service;
 
+	#[\Override]
 	protected function setUp(): void {
 		parent::setUp();
 		$this->fieldValueMapper = $this->createMock(FieldValueMapper::class);

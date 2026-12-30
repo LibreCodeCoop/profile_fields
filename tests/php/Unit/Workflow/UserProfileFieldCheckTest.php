@@ -36,6 +36,7 @@ class UserProfileFieldCheckTest extends TestCase {
 	private ProfileFieldValueSubjectContext $workflowSubjectContext;
 	private UserProfileFieldCheck $check;
 
+	#[\Override]
 	protected function setUp(): void {
 		parent::setUp();
 

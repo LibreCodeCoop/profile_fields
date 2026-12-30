@@ -26,6 +26,10 @@ SPDX-License-Identifier: AGPL-3.0-or-later
 			<directory name="vendor-bin" />
 		</ignoreFiles>
 	</projectFiles>
+	<extraFiles>
+		<directory name="vendor-bin/phpunit/vendor/phpunit" />
+		<directory name="vendor-bin/psalm/vendor/doctrine/dbal/src" />
+	</extraFiles>
 	<issueHandlers>
 		<UndefinedClass>
 			<errorLevel type="suppress">

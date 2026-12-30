@@ -39,7 +39,7 @@ class FieldValueService {
 	}
 
 	/**
-	 * @param array<string, mixed>|scalar|null $rawValue
+	 * @param array<array-key, mixed>|scalar|null $rawValue
 	 */
 	public function upsert(
 		FieldDefinition $definition,
@@ -93,7 +93,7 @@ class FieldValueService {
 	}
 
 	/**
-	 * @param array<string, mixed>|scalar|null $rawValue
+	 * @param array<array-key, mixed>|scalar|null $rawValue
 	 * @return array<string, mixed>
 	 */
 	public function normalizeValue(FieldDefinition $definition, array|string|int|float|bool|null $rawValue): array {
@@ -127,7 +127,7 @@ class FieldValueService {
 	}
 
 	/**
-	 * @param array<string, mixed>|scalar|null $rawValue
+	 * @param array<array-key, mixed>|scalar|null $rawValue
 	 * @return list<FieldValue>
 	 */
 	public function findByDefinitionAndRawValue(FieldDefinition $definition, array|string|int|float|bool|null $rawValue): array {
@@ -139,7 +139,7 @@ class FieldValueService {
 	}
 
 	/**
-	 * @param array<string, mixed>|scalar|null $rawValue
+	 * @param array<array-key, mixed>|scalar|null $rawValue
 	 * @return array{total: int, matches: list<FieldValue>}
 	 */
 	public function searchByDefinition(
@@ -439,7 +439,7 @@ class FieldValueService {
 	}
 
 	/**
-	 * @param array<string, mixed>|scalar|null $rawValue
+	 * @param array<array-key, mixed>|scalar|null $rawValue
 	 * @return array{value: mixed}
 	 */
 	private function normalizeSearchValue(FieldDefinition $definition, string $operator, array|string|int|float|bool|null $rawValue): array {
