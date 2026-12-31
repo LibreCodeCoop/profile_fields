@@ -8,6 +8,8 @@
 declare(strict_types=1);
 
 use Behat\Hook\AfterScenario;
+use Behat\Step\Given;
+use Behat\Step\When;
 use donatj\MockWebServer\MockWebServer;
 use donatj\MockWebServer\RequestInfo;
 use Libresign\NextcloudBehat\NextcloudApiContext;
@@ -16,9 +18,7 @@ class MockWebServerContext extends NextcloudApiContext {
 	/** @var array<string, MockWebServer> */
 	private array $mockServers = [];
 
-	/**
-	 * @Given /^the mock web server "([^"]*)" is started$/
-	 */
+	#[Given('/^the mock web server "([^"]*)" is started$/')]
 	public function theMockWebServerIsStarted(string $serverName): void {
 		if (isset($this->mockServers[$serverName]) && $this->mockServers[$serverName]->isRunning()) {
 			return;
@@ -29,24 +29,18 @@ class MockWebServerContext extends NextcloudApiContext {
 		$this->mockServers[$serverName] = $server;
 	}
 
-	/**
-	 * @Given /^save the mock web server "([^"]*)" root URL as "([^"]*)"$/
-	 */
+	#[Given('/^save the mock web server "([^"]*)" root URL as "([^"]*)"$/')]
 	public function saveTheMockWebServerRootUrlAs(string $serverName, string $fieldName): void {
 		$this->fields[$fieldName] = $this->getMockServer($serverName)->getServerRoot();
 	}
 
-	/**
-	 * @When /^read the last request from mock web server "([^"]*)"$/
-	 */
+	#[When('/^read the last request from mock web server "([^"]*)"$/')]
 	public function readTheLastRequestFromMockWebServer(string $serverName): void {
 		$request = $this->getLastRequest($serverName);
 		self::$commandOutput = json_encode($request, JSON_PRETTY_PRINT | JSON_UNESCAPED_SLASHES | JSON_THROW_ON_ERROR);
 	}
 
-	/**
-	 * @When /^read the last request body from mock web server "([^"]*)"$/
-	 */
+	#[When('/^read the last request body from mock web server "([^"]*)"$/')]
 	public function readTheLastRequestBodyFromMockWebServer(string $serverName): void {
 		$input = $this->getLastRequest($serverName)->getInput();
 
@@ -58,9 +52,7 @@ class MockWebServerContext extends NextcloudApiContext {
 		}
 	}
 
-	/**
-	 * @When /^read the last Nextcloud log entry containing "([^"]*)"$/
-	 */
+	#[When('/^read the last Nextcloud log entry containing "([^"]*)"$/')]
 	public function readTheLastNextcloudLogEntryContaining(string $needle): void {
 		$logPath = static::findParentDirContainingFile('console.php') . '/data/nextcloud.log';
 
