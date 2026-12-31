@@ -118,6 +118,7 @@ OC.L10N.register(
     "is" : "是",
     "is not" : "不是",
     "contains" : "包含",
+    "does not contain" : "不包含",
     "Administrators" : "管理員"
 },
 "nplurals=1; plural=0;");
